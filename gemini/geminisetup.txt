@@ -1,0 +1,5 @@
+First
+0) Ensure in seperate directory
+1) Create virtual enviorment: python3 -m venv .venv
+2) Source: source .venv/bin/activate
+3) Install Gemini Library: pip install -U google-genai
