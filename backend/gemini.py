@@ -25,7 +25,8 @@ def describe_image_bytes(image_bytes: bytes, *, mime_type: str | None = None) ->
     # This searches your computer for a variable named 'GEMINI_API_KEY'.
     # If it can't find one, it falls back to the hardcoded string provided as the second argument.
     api_key = os.environ.get("GEMINI_API_KEY", "")
-    
+    print(f"Using GEMINI_API_KEY: {api_key[:4]}...{api_key[-4:]}")  # Only show the first and last 4 chars for safety
+
     # Safety check: If both the system variable and the fallback are missing, halt execution.
     if not api_key:
         raise RuntimeError(
